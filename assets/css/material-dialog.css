@@ -1,0 +1,257 @@
+/* Hirakasei · Dialog Interaktif, Tahap 5.1 tambahan
+   Hanya memengaruhi konten bertanda .hk-dialog, tanpa mengubah tema global. */
+.hk-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.25rem 0 1.75rem;
+  padding: 1rem;
+  border-radius: 1.5rem;
+  border: 1px solid #ffd5e2;
+  background: linear-gradient(160deg, #fff8fa 0%, #f8f3ff 100%);
+  font-family: 'Nunito', sans-serif;
+}
+
+.hk-dialog .hk-dialog-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  padding: .25rem .3rem .85rem;
+  border-bottom: 1px solid #fbd3e0;
+}
+
+.hk-dialog .hk-dialog-toolbar-title {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-weight: 800;
+  font-size: .95rem;
+  color: #9d3a71;
+}
+
+.hk-dialog .hk-dialog-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.hk-dialog .hk-dialog-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  padding: .4rem .75rem;
+  min-height: 36px;
+  border: 1px solid #ffc4d7;
+  border-radius: 999px;
+  background: #fff;
+  color: #c73266;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: .82rem;
+  line-height: 1.2;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background .15s, border-color .15s;
+}
+
+.hk-dialog .hk-dialog-button:hover {
+  background: #ffe9f0;
+  border-color: #ff7b9c;
+}
+
+.hk-dialog .hk-dialog-button:focus-visible {
+  outline: 3px solid #a855f7;
+  outline-offset: 2px;
+}
+
+.hk-dialog .hk-dialog-button:disabled {
+  opacity: .48;
+  cursor: not-allowed;
+}
+
+.hk-dialog .hk-dialog-button-play {
+  background: #ff5c8a;
+  border-color: #ff5c8a;
+  color: white;
+}
+
+.hk-dialog .hk-dialog-button-play:hover {
+  background: #e64072;
+  color: white;
+}
+
+.hk-dialog .hk-dialog-status {
+  padding: 0 .3rem;
+  margin: 0 !important;
+  font-size: .79rem;
+  color: #735b76;
+  line-height: 1.35;
+  min-height: 1rem;
+}
+
+.hk-dialog .hk-dialog-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: flex-start;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 87%;
+  min-width: 170px;
+  padding: .8rem 1rem;
+  background: #fff;
+  border: 1px solid #ffd2e0;
+  border-radius: .55rem 1.15rem 1.15rem 1.15rem;
+  box-shadow: 0 4px 15px rgba(158, 75, 109, .07);
+}
+
+.hk-dialog .hk-dialog-item.hk-dialog-right {
+  align-self: flex-end;
+  background: #f3e9ff;
+  border-color: #e5d0ff;
+  border-radius: 1.15rem .55rem 1.15rem 1.15rem;
+}
+
+.hk-dialog .hk-dialog-item.hk-dialog-speaking {
+  border-color: #ff5c8a;
+  box-shadow: 0 0 0 2px rgba(255, 92, 138, .16);
+}
+
+.hk-dialog .hk-dialog-item .hk-dialog-speaker {
+  font-size: .76rem;
+  font-weight: 800;
+  color: #b43f71;
+  margin: 0 0 .4rem !important;
+  line-height: 1.3;
+}
+
+.hk-dialog .hk-dialog-item.hk-dialog-right .hk-dialog-speaker {
+  color: #8740c2;
+}
+
+.hk-dialog .hk-dialog-item .hk-dialog-japanese {
+  margin: 0 0 .4rem !important;
+  color: #243047;
+  font-size: 1.07rem;
+  line-height: 1.65;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.hk-dialog .hk-dialog-item .hk-dialog-romaji {
+  margin: 0 0 .32rem !important;
+  font-size: .87rem;
+  color: #5e6474;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.hk-dialog .hk-dialog-item .hk-dialog-translation {
+  margin: 0 !important;
+  font-size: .88rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.hk-dialog .hk-dialog-item .hk-dialog-speech-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .6rem;
+  width: 100%;
+}
+
+.hk-dialog .hk-dialog-item .hk-dialog-audio {
+  font-size: .75rem;
+  color: #a855f7;
+  overflow-wrap: anywhere;
+}
+
+.dark .hk-dialog {
+  background: linear-gradient(160deg, #291c30, #1e293b);
+  border-color: #714159;
+}
+
+.dark .hk-dialog .hk-dialog-toolbar {
+  border-color: #75445b;
+}
+
+.dark .hk-dialog .hk-dialog-toolbar-title {
+  color: #ffb7cb;
+}
+
+.dark .hk-dialog .hk-dialog-button {
+  color: #ffd2df;
+  background: #3a2a41;
+  border-color: #7d4a60;
+}
+
+.dark .hk-dialog .hk-dialog-button:hover {
+  background: #50334b;
+}
+
+.dark .hk-dialog .hk-dialog-button-play {
+  color: #fff;
+  background: #e64072;
+  border-color: #e64072;
+}
+
+.dark .hk-dialog .hk-dialog-status {
+  color: #dfc5d5;
+}
+
+.dark .hk-dialog .hk-dialog-item {
+  background: #272b40;
+  border-color: #704661;
+}
+
+.dark .hk-dialog .hk-dialog-item.hk-dialog-right {
+  background: #352745;
+  border-color: #68428b;
+}
+
+.dark .hk-dialog .hk-dialog-item .hk-dialog-speaker {
+  color: #ffb0cc;
+}
+
+.dark .hk-dialog .hk-dialog-item.hk-dialog-right .hk-dialog-speaker {
+  color: #e0bdff;
+}
+
+.dark .hk-dialog .hk-dialog-item .hk-dialog-japanese {
+  color: #f7f3fc;
+}
+
+.dark .hk-dialog .hk-dialog-item .hk-dialog-romaji,
+.dark .hk-dialog .hk-dialog-item .hk-dialog-translation {
+  color: #d9d6e3;
+}
+
+@media (max-width:640px) {
+  .hk-dialog {
+    padding: .7rem;
+    gap: .75rem;
+    border-radius: 1rem;
+  }
+
+  .hk-dialog .hk-dialog-item {
+    max-width: 94%;
+    min-width: 0;
+    padding: .7rem .8rem;
+  }
+
+  .hk-dialog .hk-dialog-item .hk-dialog-japanese {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .hk-dialog .hk-dialog-button {
+    transition: none;
+  }
+}

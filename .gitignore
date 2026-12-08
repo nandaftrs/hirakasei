@@ -1,0 +1,96 @@
+
+# ==================================================
+# HIRAKASEI - GITIGNORE
+# PHP & MySQL Web Application
+# ==================================================
+
+
+# --------------------------------------------------
+# 1. ENVIRONMENT & SENSITIVE CONFIGURATION
+# --------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+# Konfigurasi database lokal/produksi tambahan
+/config/database.local.php
+/config/database.production.php
+/config/database.secret.php
+
+
+# --------------------------------------------------
+# 2. USER UPLOADS
+# --------------------------------------------------
+
+# Foto profil hasil upload pengguna
+/assets/images/avatars/*
+
+# Tetap sertakan avatar default aplikasi
+!/assets/images/avatars/default.png
+
+# File upload pengguna
+/assets/uploads/
+
+
+# --------------------------------------------------
+# 3. LOG & ERROR FILES
+# --------------------------------------------------
+
+*.log
+error_log
+error_log.*
+
+
+# --------------------------------------------------
+# 4. DATABASE BACKUP
+# --------------------------------------------------
+
+# Backup database otomatis
+*.sql.gz
+*.sql.zip
+*.bak.sql
+
+# Catatan:
+# database.sql dan seed_quizzes.sql tetap disertakan.
+
+
+# --------------------------------------------------
+# 5. DEPENDENCIES
+# --------------------------------------------------
+
+/vendor/
+/node_modules/
+
+
+# --------------------------------------------------
+# 6. TEMPORARY FILES
+# --------------------------------------------------
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+
+
+# --------------------------------------------------
+# 7. OPERATING SYSTEM
+# --------------------------------------------------
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# --------------------------------------------------
+# 8. CODE EDITOR
+# --------------------------------------------------
+
+.vscode/
+.idea/
+
+
+# ==================================================
+# END OF GITIGNORE
+# ==================================================
