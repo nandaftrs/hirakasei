@@ -101,6 +101,17 @@
             }, 1000); // Tampilkan setelah popup level up (jika ada)
             <?php unset($_SESSION['new_badges']); ?>
         <?php endif; ?>
-    </script>
+    
+        </script>
+
+<!-- Global Logout Confirmation -->
+<?php
+
+    require_once __DIR__ . '/../functions/auth.php';
+
+    hkRenderLogoutConfirmation();
+
+?>
+
 </body>
 </html>

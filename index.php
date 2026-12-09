@@ -1,6 +1,11 @@
+
 <?php
+
 require_once 'config/app.php';
+require_once 'functions/auth.php';
+
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -276,5 +281,15 @@ require_once 'config/app.php';
             </div>
         </div>
     </footer>
+
+    <!-- Logout Confirmation -->
+    <?php if (isLoggedIn()): ?>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<?php hkRenderLogoutConfirmation('auth/logout.php'); ?>
+
+<?php endif; ?>
+
 </body>
 </html>
